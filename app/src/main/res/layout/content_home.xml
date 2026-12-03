@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    app:layout_behavior="@string/appbar_scrolling_view_behavior"
+    tools:context=".HomeActivity"
+    tools:showIn="@layout/app_bar_home">
+
+    <TextView
+        android:id="@+id/imageHint"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_centerInParent="true"
+        android:hint="@string/image_is_here" />
+
+    <ImageView
+        android:id="@+id/capturedImage"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_margin="5dp"
+        android:background="@drawable/border"
+        android:scaleType="centerInside" />
+
+    <!--<Button-->
+    <!--android:id="@+id/captureImage"-->
+    <!--style="@style/Widget.AppCompat.Button.Borderless.Colored"-->
+    <!--android:layout_width="match_parent"-->
+    <!--android:layout_height="wrap_content"-->
+    <!--android:layout_alignParentBottom="true"-->
+    <!--android:layout_margin="2dp"-->
+    <!--android:background="#81D4FA"-->
+    <!--android:text="Capture Image"-->
+    <!--android:textAppearance="@style/TextAppearance.AppCompat.Button"-->
+    <!--android:textStyle="bold" />-->
+
+
+</RelativeLayout>
