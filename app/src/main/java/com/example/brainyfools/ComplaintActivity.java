@@ -60,7 +60,7 @@ public class ComplaintActivity extends AppCompatActivity
                 String displayDetails = dustbinDetails(complaint, dustbinIdNumber, areaDetail);
 
                 Intent intent = new Intent(Intent.ACTION_SENDTO);
-                intent.setData(Uri.parse("mailto:singhsiddharth808@gmail.com"));
+                intent.setData(Uri.parse("mailto:" + getString(R.string.complaint_email)));
 
 
                 intent.putExtra(Intent.EXTRA_SUBJECT, "Dustbin Details");
@@ -92,7 +92,7 @@ public class ComplaintActivity extends AppCompatActivity
                 String displayDetails = dustbinDetails(complaint, dustbinIdNumber, areaDetail);
 
                 Intent intent = new Intent(Intent.ACTION_SENDTO);
-                intent.setData(Uri.parse("smsto:8586916231"));
+                intent.setData(Uri.parse("smsto:" + getString(R.string.complaint_phone)));
                 intent.putExtra("subject", "Dustbin Details");
                 intent.putExtra("sms_body", displayDetails);
                 if (intent.resolveActivity(getPackageManager()) != null) {
@@ -198,7 +198,7 @@ public class ComplaintActivity extends AppCompatActivity
 //        String displayDetails = dustbinDetails(complaint, dustbinIdNumber, areaDetail);
 //
 //        Intent intent = new Intent(Intent.ACTION_SENDTO);
-//        intent.setData(Uri.parse("mailto:singhsiddharth808@gmail.com"));
+//        intent.setData(Uri.parse("mailto:" + getString(R.string.complaint_email)));
 //
 //
 //        intent.putExtra(Intent.EXTRA_SUBJECT, "Dustbin Details");
@@ -227,7 +227,7 @@ public class ComplaintActivity extends AppCompatActivity
 //        String displayDetails = dustbinDetails(complaint, dustbinIdNumber, areaDetail);
 //
 //        Intent intent = new Intent(Intent.ACTION_SENDTO);
-//        intent.setData(Uri.parse("smsto:8586916231"));
+//        intent.setData(Uri.parse("smsto:" + getString(R.string.complaint_phone)));
 //        intent.putExtra("subject", "Dustbin Details");
 //        intent.putExtra("sms_body", displayDetails);
 //        if (intent.resolveActivity(getPackageManager()) != null) {

@@ -9,5 +9,7 @@
     <string name="title_activity_complaint_activity">Complaint</string>
     <string name="title_activity_maps">Truck Location</string>
     <string name="image_is_here">Image is here</string>
+    <string name="complaint_email">complaints@example.com</string>
+    <string name="complaint_phone">+10000000000</string>
 
 </resources>

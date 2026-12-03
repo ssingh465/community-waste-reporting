@@ -160,8 +160,8 @@ Captured photos are stored in the device's public Pictures directory and exposed
 
 ## Current Configuration Notes
 
-- Complaint email is currently sent to `singhsiddharth808@gmail.com`.
-- SMS complaints are sent to `8586916231`.
+- Complaint email uses `complaints@example.com` in `app/src/main/res/values/strings.xml`; replace it with the intended public support address.
+- SMS complaints use `+10000000000` in `app/src/main/res/values/strings.xml`; replace it with the intended public support number.
 - Complaint submission depends on an email or SMS application installed on the device.
 - The map currently uses a default Sydney marker and does not track the user's live location or real collection-truck locations.
 - The Share and Rate drawer actions are UI placeholders.
